@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Pritamnikam01
-- 👀 I’m interested in somputer field courses
+- 👀 I’m interested in Computer field courses
 - 🌱 I’m currently gave 12th exam
 - 💞️ I’m looking to collaborate on open source university 
 - 📫 How to reach me -nikampritam035@gmail.com 
